@@ -1,0 +1,8 @@
+Map data © OpenStreetMap contributors, licensed under ODbL.
+https://www.openstreetmap.org/copyright
+
+Sol_Zhagalau_district.geojson is a local derivative of the OpenStreetMap XML map extract retrieved 2026-12-05.
+https://www.openstreetmap.org/api/0.6/map?bbox=65.448,44.809,65.503,44.848
+https://www.openstreetmap.org/relation/19431935
+
+QalaTwin_Sol_Zhagalau.geojson is the supplied study dataset. Its source, date, and license are recorded in its metadata and per-feature properties.
